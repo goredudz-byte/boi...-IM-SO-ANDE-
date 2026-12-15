@@ -1,0 +1,13 @@
+Read /root/.icewm/nscde-menu
+AddToMenu ANDE "ANDE" Title
++ "Keyboard" Exec exec /ande-keys
++ "Terminal" Exec exec xterm -fa Monospace -fs 13
++ "Files" Exec exec xfe /root
++ "Android apps (fast)" Popup NativeApps
++ "Android apps (system)" Popup SystemApps
++ "Android apps (X11)" Popup XApps
++ "Use Shizuku" Exec exec /bin/sh /request -4
++ "Switch to ADB" Exec exec /bin/sh /request -5
++ "Fastfetch" Exec exec xterm -hold -e /usr/local/bin/fastfetch
++ "Session and desktop mode" Exec exec /bin/sh /request -3
+AddToMenu m_RootMenu "ANDE" Popup ANDE

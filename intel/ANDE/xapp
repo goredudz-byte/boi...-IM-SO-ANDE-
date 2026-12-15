@@ -1,0 +1,104 @@
+#!/bin/sh
+# Only talk to this device. Never auto-connect to a discovered network peer.
+export ADB_SERVER_SOCKET=localfilesystem:/tmp/ande-adb.sock ADB_MDNS_AUTO_CONNECT=0
+export TMPDIR=/tmp ANDROID_USER_HOME=/root/.android
+export SDL_VIDEODRIVER=x11 SDL_RENDER_DRIVER=software SDL_VIDEO_X11_XSHM=0
+export SCRCPY_SERVER_PATH=/usr/share/scrcpy/scrcpy-server
+umask 077
+portfile=/root/.ande-port
+pause(){ printf '\nPress Enter to close. '; read -r reply; }
+valid(){
+ case "$1" in ''|*[!0-9]*|0*) return 1;; esac
+ [ "${#1}" -le 5 ] && [ "$1" -le 65535 ]
+}
+askport(){
+ printf '%s' "$1"
+ read -r port || exit 1
+ valid "$port" || { echo 'Invalid port.'; pause; exit 1; }
+}
+case "$1" in
+ connect|pair|waydroid|stop)
+  if [ "$1" = stop ]; then
+   rm -f "$portfile"
+   adb kill-server
+   echo 'Local bridge stopped. Forget ANDE in Android debugging settings to revoke pairing.'
+   pause; exit 0
+  fi
+  echo 'This lets ANDE run debugging commands on this device.'
+  echo 'Only proceed if you trust this build and the programs inside ANDE.'
+  echo 'Use the 123 button at the top for touch input.'
+  if [ "$1" = pair ]; then
+   echo 'Open Wireless debugging > Pair device with pairing code in split screen.'
+   askport 'Pairing port (not the six-digit code): '
+   adb pair "127.0.0.1:$port" || { pause; exit 1; }
+   echo 'Next use the connection port on the main Wireless debugging screen.'
+  fi
+  if [ "$1" = waydroid ]; then
+   printf 'Press Enter to connect to Waydroid on this device, or close to cancel. '
+   read -r answer || exit 1
+   port=5555
+  else
+   askport 'Connection port: '
+  fi
+  target=127.0.0.1:$port
+  adb connect "$target"
+  echo 'Accept the Android debugging dialog if prompted.'
+  for i in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15; do
+   if [ "$(adb -s "$target" get-state 2>/dev/null)" = device ]; then
+    echo "$port" >"$portfile"
+    echo 'Ready. Choose Android apps (X11) in the IceWM menu.'
+    pause; exit 0
+   fi
+   sleep 1
+  done
+  echo 'Connection unavailable. Check debugging permission and the port.'
+  pause; exit 1;;
+ error)
+  echo 'ANDE could not open an X11 app window.'
+  tail -n 10 "$2"
+  case "$3" in ''|*[!0-9]*) pause;; *)
+   printf '\nOpen this app through Android instead? [y/N] '
+   read -r answer
+   case "$answer" in y|Y) /bin/sh /request "$3";; esac;;
+  esac
+  exit 1;;
+ run) ;;
+ *) exit 1;;
+esac
+pkg=$2
+index=$3
+case "$pkg" in ''|*[!a-zA-Z0-9._]*|.*) exit 1;; esac
+log=/tmp/ande-app-$$.log
+fail(){
+ if [ "$ADB" = /sbridge ] && [ -s /tmp/ande-display-error ];then tail -c 420 /tmp/ande-display-error >>"$log";fi
+ xterm -T 'ANDE - X11 launch' -geometry 78x17 -fa Monospace -fs 12 -e /bin/sh /xapp error "$log" "$index"
+ rm -f "$log"; exit 1
+}
+if [ -f /tmp/ande-shizuku ];then
+ if [ "$(cat /tmp/ande-shizuku)" != ready ];then
+  echo 'Start Shizuku and choose X11 setup > Use Shizuku, or switch to ADB.' >"$log"; fail
+ fi
+ export ADB=/sbridge
+ rm -f /tmp/ande-display-error
+ target=ANDE
+ set -- --port=27183:27199
+else
+port=$(cat "$portfile" 2>/dev/null)
+if ! valid "$port"; then
+ echo 'Choose X11 setup in the IceWM menu and connect this device first.' >"$log"; fail
+fi
+target=127.0.0.1:$port
+if [ "$(adb -s "$target" get-state 2>"$log")" != device ]; then
+ adb connect "$target" >>"$log" 2>&1
+ if [ "$(adb -s "$target" get-state 2>>"$log")" != device ];then
+  echo 'Reconnect using X11 setup if the debugging port changed.' >>"$log"; fail
+ fi
+fi
+set -- --force-adb-forward
+fi
+title=$(cat "/tmp/ande-titles/$pkg" 2>/dev/null)
+scrcpy --serial="$target" --new-display=720x480/120 --start-app="$pkg" \
+ --no-vd-system-decorations --no-audio --no-clipboard-autosync "$@" \
+ --window-title="${title:-$pkg}" --window-width=720 --window-height=480 \
+ --max-fps=30 --video-bit-rate=2500000 >"$log" 2>&1 || fail
+rm -f "$log"

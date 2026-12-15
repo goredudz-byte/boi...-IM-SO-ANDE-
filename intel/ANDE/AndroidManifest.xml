@@ -1,0 +1,19 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.ande.desktop" android:versionCode="17" android:versionName="0.6.9">
+ <uses-permission android:name="android.permission.INTERNET"/>
+ <uses-permission android:name="moe.shizuku.manager.permission.API_V23"/>
+ <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="28"/>
+ <queries><package android:name="moe.shizuku.privileged.api"/><intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent></queries>
+ <application android:icon="@mipmap/ande" android:roundIcon="@mipmap/ande" android:label="ANDE" android:name="org.ande.desktop.AndeApp" android:hasCode="true" android:allowBackup="false" android:extractNativeLibs="true" android:theme="@android:style/Theme.Material.NoActionBar.Fullscreen">
+  <meta-data android:name="moe.shizuku.client.V3_SUPPORT" android:value="true"/>
+  <provider android:name="rikka.shizuku.ShizukuProvider" android:authorities="org.ande.desktop.shizuku" android:enabled="true" android:multiprocess="false" android:exported="true" android:permission="android.permission.INTERACT_ACROSS_USERS_FULL"/>
+  <service android:name=".HybridCursor" android:label="ANDE Cursor" android:exported="true" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+   <intent-filter><action android:name="android.accessibilityservice.AccessibilityService"/></intent-filter>
+   <meta-data android:name="android.accessibilityservice" android:resource="@xml/ande_cursor"/>
+  </service>
+  <activity android:name="android.app.NativeActivity" android:exported="true" android:resizeableActivity="true" android:launchMode="singleTask" android:screenOrientation="sensorLandscape" android:configChanges="orientation|screenSize|keyboardHidden|keyboard|navigation|uiMode|smallestScreenSize|density">
+   <meta-data android:name="android.app.lib_name" android:value="ande"/>
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.HOME"/><category android:name="android.intent.category.DEFAULT"/></intent-filter>
+  </activity>
+ </application>
+</manifest>

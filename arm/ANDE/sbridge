@@ -1,0 +1,41 @@
+#!/bin/sh
+# Local scrcpy transport adapter. Handles only the 3.2 client operations
+# below. No Android shell command or user argument is evaluated.
+set -eu
+umask 077
+case "$1" in
+ start-server|kill-server) exit 0;;
+ devices) printf 'List of devices attached\nANDE\tdevice product:ande model:Shizuku device:ande transport_id:1\n\n';exit 0;;
+ -s) [ "$2" = ANDE ] || exit 1;shift 2;;
+ *) exit 1;;
+esac
+check_id(){
+ case "$id" in ''|*[!a-f0-9]*) exit 1;; esac
+ [ "${#id}" = 8 ] || exit 1
+}
+case "$1" in
+ push) exit 0;; # same server DEX is installed in the signed APK
+ reverse)
+  if [ "$2" = --remove ];then id=${3#localabstract:scrcpy_};check_id;rm -f "/tmp/map-$id";exit 0;fi
+  id=${2#localabstract:scrcpy_};check_id
+  port=${3#tcp:}
+  case "$port" in 2718[3-9]|2719[0-9]) ;; *) exit 1;; esac
+  echo "$port" >"/tmp/map-$id";;
+ shell)
+  id=''
+  for arg in "$@";do case "$arg" in scid=*) id=${arg#scid=};; esac;done
+  check_id
+  prefix=/tmp/display-$id
+  rm -f "$prefix.reply"
+  mv "/tmp/map-$id" "$prefix.request"
+  i=0
+  until [ -s "$prefix.reply" ];do
+   i=$((i+1));if [ "$i" -gt 150 ];then rm -f "$prefix.request";echo 'Shizuku timed out' >&2;exit 1;fi
+   sleep .1
+  done
+  result=$(cat "$prefix.reply");rm -f "$prefix.reply"
+  [ "$result" = ok ] || { echo "Shizuku: $result" >&2;exit 1; }
+  # scrcpy owns the lifetime of this subprocess.
+  exec /bin/busybox sleep 86400;;
+ *) exit 1;;
+esac

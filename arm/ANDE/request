@@ -1,0 +1,3 @@
+#!/bin/sh
+echo "$1" >/tmp/action.new
+mv /tmp/action.new /tmp/action

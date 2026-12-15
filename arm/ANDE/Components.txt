@@ -1,0 +1,258 @@
+abseil-cpp-base 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-city 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-cord 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-cord-internal 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-cordz-functions 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-cordz-handle 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-cordz-info 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-crc-cord-state 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-crc-internal 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-crc32c 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-debugging-internal 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-die-if-null 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-examine-stack 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-exponential-biased 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-hash 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-int128 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-kernel-timeout-internal 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-log-globals 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-log-initialize 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-log-internal-check-op 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-log-internal-conditions 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-log-internal-format 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-log-internal-globals 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-log-internal-log-sink-set 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-log-internal-message 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-log-internal-nullguard 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-log-internal-proto 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-log-sink 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-low-level-hash 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-malloc-internal 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-raw-hash-set 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-raw-logging-internal 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-spinlock-wait 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-stacktrace 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-status 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-statusor 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-str-format-internal 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-strerror 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-strings 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-strings-internal 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-symbolize 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-synchronization 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-throw-delegate 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-time 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+abseil-cpp-time-zone 20240722.1-r1 Apache-2.0 https://abseil.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e706802dc523d4283241bd6ff6f5435a181edea0/main/abseil-cpp
+alpine-baselayout 3.7.0-r0 GPL-2.0-only https://git.alpinelinux.org/cgit/aports/tree/main/alpine-baselayout https://gitlab.alpinelinux.org/alpine/aports/-/tree/540d8477019887cc6534152e92c3b12676e35d7b/main/alpine-baselayout
+alpine-baselayout-data 3.7.0-r0 GPL-2.0-only https://git.alpinelinux.org/cgit/aports/tree/main/alpine-baselayout https://gitlab.alpinelinux.org/alpine/aports/-/tree/540d8477019887cc6534152e92c3b12676e35d7b/main/alpine-baselayout
+alsa-lib 1.2.14-r0 LGPL-2.1-or-later https://alsa-project.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/f6a0cbdd8c10b9768f15f7ba2d84af5df3d4c76b/main/alsa-lib
+android-tools 35.0.2-r16 Apache-2.0 MIT https://sites.google.com/a/android.com/tools/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/1bc8dfc63cf800c7eb2516197fd0b13ff862a073/community/android-tools
+aom-libs 3.12.1-r0 BSD-2-Clause AND custom https://aomedia.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/39271601b7726ed14488de8f9d119380433a65b6/main/aom
+brotli-libs 1.1.1-r0 MIT https://github.com/google/brotli https://gitlab.alpinelinux.org/alpine/aports/-/tree/0b8db0af6fbe8b8bc7e50e5f64b2f88bc0d6aa16/main/brotli
+busybox 1.37.0-r21 GPL-2.0-only https://busybox.net/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/25f5fb6a37f4d6e90ed7605f669d419effd6eff2/main/busybox
+busybox-binsh 1.37.0-r21 GPL-2.0-only https://busybox.net/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/25f5fb6a37f4d6e90ed7605f669d419effd6eff2/main/busybox
+cairo 1.18.4-r0 LGPL-2.1-or-later OR MPL-1.1 https://cairographics.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/7fe77742880d49da1db854abd16e78073d538983/main/cairo
+cjson 1.7.19-r0 MIT https://github.com/DaveGamble/cJSON https://gitlab.alpinelinux.org/alpine/aports/-/tree/ec2f6022027809c9f7d9d9d461877db975f9ea9c/main/cjson
+dbus-libs 1.16.6-r0 AFL-2.1 OR GPL-2.0-or-later https://www.freedesktop.org/Software/dbus https://gitlab.alpinelinux.org/alpine/aports/-/tree/381a25c709d4a3c46ee09af802464c08ec6b17e4/main/dbus
+encodings 1.0.7-r1 Public Domain https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/b24a4cdf2a2e4b41de4d78979aa9aae0d1383ebc/main/encodings
+ffmpeg-libavcodec 6.1.2-r2 GPL-2.0-or-later AND LGPL-2.1-or-later https://ffmpeg.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/19c99e366c9185609249108011f9f621c66f204e/community/ffmpeg
+ffmpeg-libavdevice 6.1.2-r2 GPL-2.0-or-later AND LGPL-2.1-or-later https://ffmpeg.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/19c99e366c9185609249108011f9f621c66f204e/community/ffmpeg
+ffmpeg-libavfilter 6.1.2-r2 GPL-2.0-or-later AND LGPL-2.1-or-later https://ffmpeg.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/19c99e366c9185609249108011f9f621c66f204e/community/ffmpeg
+ffmpeg-libavformat 6.1.2-r2 GPL-2.0-or-later AND LGPL-2.1-or-later https://ffmpeg.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/19c99e366c9185609249108011f9f621c66f204e/community/ffmpeg
+ffmpeg-libavutil 6.1.2-r2 GPL-2.0-or-later AND LGPL-2.1-or-later https://ffmpeg.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/19c99e366c9185609249108011f9f621c66f204e/community/ffmpeg
+ffmpeg-libpostproc 6.1.2-r2 GPL-2.0-or-later AND LGPL-2.1-or-later https://ffmpeg.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/19c99e366c9185609249108011f9f621c66f204e/community/ffmpeg
+ffmpeg-libswresample 6.1.2-r2 GPL-2.0-or-later AND LGPL-2.1-or-later https://ffmpeg.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/19c99e366c9185609249108011f9f621c66f204e/community/ffmpeg
+ffmpeg-libswscale 6.1.2-r2 GPL-2.0-or-later AND LGPL-2.1-or-later https://ffmpeg.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/19c99e366c9185609249108011f9f621c66f204e/community/ffmpeg
+fmt 11.2.0-r0 MIT https://fmt.dev/latest/index.html https://gitlab.alpinelinux.org/alpine/aports/-/tree/ccefbe4165053554d0705259bf3e8bfa8dc35f55/main/fmt
+font-alias 1.0.5-r0 custom https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/ae9232982eb677d120e663a4ead0cabc81b244d8/main/font-alias
+font-cursor-misc 1.0.4-r1 Public Domain https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/b24a4cdf2a2e4b41de4d78979aa9aae0d1383ebc/main/font-cursor-misc
+font-dejavu 2.37-r6 Bitstream-Vera https://dejavu-fonts.github.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/59420f440b2e664f7be1a6e135a3175aab56cd51/main/font-dejavu
+font-misc-misc 1.1.3-r1 Public Domain https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/b24a4cdf2a2e4b41de4d78979aa9aae0d1383ebc/main/font-misc-misc
+fontconfig 2.15.0-r3 MIT https://www.freedesktop.org/wiki/Software/fontconfig https://gitlab.alpinelinux.org/alpine/aports/-/tree/51e91d4ddc3af0a24206dad5e43d71a6863f90ba/main/fontconfig
+fox 1.6.59-r0 LGPL-3.0-or-later http://www.fox-toolkit.org https://gitlab.alpinelinux.org/alpine/aports/-/tree/b24fb5aaf9ad5b28a3d26902668cc1da1e84b930/community/fox
+freetype 2.13.3-r0 FTL OR GPL-2.0-or-later https://www.freetype.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/2d656868790548d7f0d43f6caf59c2b2e43eb251/main/freetype
+fribidi 1.0.16-r1 LGPL-2.1-or-later https://github.com/fribidi/fribidi https://gitlab.alpinelinux.org/alpine/aports/-/tree/be0833caee3020f089f02c5d7223e971a9a11ffb/main/fribidi
+gdbm 1.24-r0 GPL-3.0-or-later https://www.gnu.org/software/gdbm/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/cf76e1b436494c60e0c188400007dbf78bbff5f0/main/gdbm
+gdk-pixbuf 2.42.12-r1 LGPL-2.1-or-later https://wiki.gnome.org/Projects/GdkPixbuf https://gitlab.alpinelinux.org/alpine/aports/-/tree/398a5aee3025ec8a4d0d761e448dc86ac777fa09/main/gdk-pixbuf
+giflib 5.2.2-r2 MIT https://sourceforge.net/projects/giflib/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/ab17c9ef3de3423c445cd0a9680d6eb1e1dc7077/main/giflib
+glib 2.84.4-r0 LGPL-2.1-or-later https://developer.gnome.org/glib/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/9a0d606dfb2af556b9b96a9e8bb511b2bd0ddbed/main/glib
+glslang-libs 1.4.309.0-r0 BSD-3-Clause AND BSD-2-Clause AND MIT AND Apache-2.0 AND GPL-3.0-or-later https://github.com/KhronosGroup/glslang https://gitlab.alpinelinux.org/alpine/aports/-/tree/9fb2f1b82faf57f28cd1846ec4e34c1bc7e088fa/main/glslang
+glu 9.0.3-r4 SGI-B-1.1 AND SGI-B-2.0 https://cgit.freedesktop.org/mesa/glu/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/93a84065c1b158732c478604e47d8a090ff98359/main/glu
+gmp 6.3.0-r3 LGPL-3.0-or-later OR GPL-2.0-or-later https://gmplib.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/187e3f7791d3390e18bc06969a5f34c385fd883e/main/gmp
+gnutls 3.8.14-r0 LGPL-2.1-or-later https://www.gnutls.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/1ea7ebc87c2ec9ee143e9fa0690bfbdc6690af16/main/gnutls
+graphite2 1.3.14-r6 LGPL-2.1-or-later OR MPL-1.1 https://graphite.sil.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/33283848034c9885d984c8e8697c645c57324938/main/graphite2
+harfbuzz 11.2.1-r0 MIT https://harfbuzz.github.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/c9247a23f6a64eefde9d75b2e6a7c7c7454d8c83/main/harfbuzz
+hwdata-pci 0.395-r0 GPL-2.0-or-later OR XFree86-1.1 https://github.com/vcrhonek/hwdata https://gitlab.alpinelinux.org/alpine/aports/-/tree/384053bb3c4e39ea7b97de07cabfdf6b72cd26ae/main/hwdata
+icewm 3.7.5-r0 LGPL-2.0-only https://github.com/ice-wm/icewm https://gitlab.alpinelinux.org/alpine/aports/-/tree/4f1a442fe3110f64eafd555d78845e6005bf9785/community/icewm
+imath 3.1.12-r0 BSD-3-Clause https://github.com/AcademySoftwareFoundation/Imath https://gitlab.alpinelinux.org/alpine/aports/-/tree/44ce39a091100c59a3bd90df6c0312d302be3171/community/imath
+imlib2 1.12.4-r0 Imlib2 https://sourceforge.net/projects/enlightenment/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/cc50f5fba7219ae46fcf613e1dd717ba0979203c/main/imlib2
+lame-libs 3.100-r5 LGPL-2.0-or-later https://lame.sourceforge.net/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/ffd76e0bae9921b604c4d3fab6e236e6c7b4039a/main/lame
+lcms2 2.19-r0 MIT https://www.littlecms.com https://gitlab.alpinelinux.org/alpine/aports/-/tree/c18abc13b5191e9d886a47526415c5db490df195/main/lcms2
+libao 1.2.2-r3 GPL-2.0-or-later https://www.xiph.org/ao https://gitlab.alpinelinux.org/alpine/aports/-/tree/b3faa3373f8173c1e2a3ec37063542765671e3ce/community/libao
+libass 0.17.3-r0 ISC https://github.com/libass/libass https://gitlab.alpinelinux.org/alpine/aports/-/tree/39a002bf1e3328110cc0aa9f3044a917d43a7671/community/libass
+libasyncns 0.8-r4 LGPL-2.0-or-later https://0pointer.de/lennart/projects/libasyncns/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/40ea6c48d709733051b824abfc3d0ed2309ae339/community/libasyncns
+libblkid 2.41.6-r1 LGPL-2.1-or-later https://git.kernel.org/cgit/utils/util-linux/util-linux.git https://gitlab.alpinelinux.org/alpine/aports/-/tree/b91fb14e28957c6f5a13c02eb9ec136c82ebd50e/main/util-linux
+libbluray 1.3.4-r1 LGPL-2.1-or-later https://www.videolan.org/developers/libbluray.html https://gitlab.alpinelinux.org/alpine/aports/-/tree/33283848034c9885d984c8e8697c645c57324938/community/libbluray
+libbsd 0.12.2-r0 BSD-3-Clause https://libbsd.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/02365e78d654a7beb23fd35d7d69f4a649009ede/main/libbsd
+libbz2 1.0.8-r6 bzip2-1.0.6 https://sourceware.org/bzip2/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/33283848034c9885d984c8e8697c645c57324938/main/bzip2
+libcrypto3 3.5.10-r0 Apache-2.0 https://www.openssl.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/f8fa79965fd31253ef78cd8b81743935fb50ff5a/main/openssl
+libdav1d 1.5.1-r0 BSD-2-Clause https://code.videolan.org/videolan/dav1d https://gitlab.alpinelinux.org/alpine/aports/-/tree/712604bc4a76e2ab8ea0d3ab24a0bca374977675/main/dav1d
+libdeflate 1.23-r0 MIT https://github.com/ebiggers/libdeflate https://gitlab.alpinelinux.org/alpine/aports/-/tree/44ce39a091100c59a3bd90df6c0312d302be3171/community/libdeflate
+libdovi 3.3.1-r1 MIT https://github.com/quietvoid/dovi_tool https://gitlab.alpinelinux.org/alpine/aports/-/tree/98997de61d4db4f7ee218709c8c0eaa66e40a64a/community/libdovi
+libdrm 2.4.124-r0 MIT https://gitlab.freedesktop.org/mesa/drm https://gitlab.alpinelinux.org/alpine/aports/-/tree/b8caec52f2b5014431a3ac8e53e37414ec9836e4/main/libdrm
+libeconf 0.6.3-r0 MIT https://github.com/openSUSE/libeconf https://gitlab.alpinelinux.org/alpine/aports/-/tree/1e0aa723fba50417893fe5f6cf72f76d044b8192/main/libeconf
+libelf 0.193-r0 GPL-3.0-or-later AND ( GPL-2.0-or-later OR LGPL-3.0-or-later ) https://sourceware.org/elfutils/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/dc9603691bcc8473911a223cfd0f3e713e6a5e2c/main/elfutils
+libexpat 2.11.0-r0 MIT https://libexpat.github.io/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/e984628726a69f707a8fa20cfa26f40ac602b5de/main/expat
+libffi 3.8.3-r0 MIT https://sourceware.org/libffi/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/8f614ad274e9bd2ea687a1b93ff2d5b3c9677111/main/libffi
+libflac 1.4.3-r1 BSD-3-Clause AND GPL-2.0-or-later https://xiph.org/flac/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/9c7716c2221405ce7810ba3eaaa1f62d2e646c20/main/flac
+libfontenc 1.1.10-r0 MIT https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/d9e6181698136a165741c3b0b73332959dbf2ac4/main/libfontenc
+libgcc 14.2.0-r6 GPL-2.0-or-later AND LGPL-2.1-or-later https://gcc.gnu.org https://gitlab.alpinelinux.org/alpine/aports/-/tree/fbf60319be3bbaf6dd32ef55cc6fb7189e05c266/main/gcc
+libgomp 14.2.0-r6 GPL-2.0-or-later AND LGPL-2.1-or-later https://gcc.gnu.org https://gitlab.alpinelinux.org/alpine/aports/-/tree/fbf60319be3bbaf6dd32ef55cc6fb7189e05c266/main/gcc
+libhwy 1.0.7-r1 Apache-2.0 https://github.com/google/highway https://gitlab.alpinelinux.org/alpine/aports/-/tree/44ce39a091100c59a3bd90df6c0312d302be3171/community/highway
+libice 1.1.2-r0 X11 https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/d4941e833167c30aa1172e6d8420d084698254ab/main/libice
+libid3tag 0.16.3-r0 GPL-2.0-or-later https://codeberg.org/tenacityteam/libid3tag https://gitlab.alpinelinux.org/alpine/aports/-/tree/aba518f5d23e1127e33658418aade664d2d5bb43/main/libid3tag
+libidn2 2.3.7-r0 GPL-2.0-or-later OR LGPL-3.0-or-later https://www.gnu.org/software/libidn#libidn2 https://gitlab.alpinelinux.org/alpine/aports/-/tree/1cdcdd0eccbee1f60078417a7aaf83f92f6e6754/main/libidn2
+libintl 0.24.1-r0 LGPL-2.1-or-later https://www.gnu.org/software/gettext/gettext.html https://gitlab.alpinelinux.org/alpine/aports/-/tree/215a26431d1b09c56cb2a9ffe10175feb9518fd8/main/gettext
+libjpeg-turbo 3.1.0-r0 BSD-3-Clause AND IJG AND Zlib https://libjpeg-turbo.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/a78c772b57d3dd6b70cdfd239493112b396a0485/main/libjpeg-turbo
+libjxl 0.10.3-r2 Apache-2.0 https://jpeg.org/jpegxl/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/974a7a844a296abe437e16b950eb75dac714f36d/community/libjxl
+libltdl 2.5.4-r1 LGPL-2.0-or-later AND GPL-2.0-or-later https://www.gnu.org/software/libtool https://gitlab.alpinelinux.org/alpine/aports/-/tree/be0833caee3020f089f02c5d7223e971a9a11ffb/main/libtool
+libmd 1.1.0-r0 BSD-3-Clause AND BSD-2-Clause AND ISC AND Beerware AND Public Domain https://www.hadrons.org/software/libmd/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/73e716067b9edc32c4cc7818cb7d206e57fdde15/main/libmd
+libmount 2.41.6-r1 LGPL-2.1-or-later https://git.kernel.org/cgit/utils/util-linux/util-linux.git https://gitlab.alpinelinux.org/alpine/aports/-/tree/b91fb14e28957c6f5a13c02eb9ec136c82ebd50e/main/util-linux
+libncursesw 6.5_p20250503-r0 X11 https://invisible-island.net/ncurses/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/3fefbe8dda8b3e85458edb190e2f3a69ad16035c/main/ncurses
+libogg 1.3.5-r5 BSD-3-Clause https://xiph.org/ogg/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/9c7716c2221405ce7810ba3eaaa1f62d2e646c20/main/libogg
+libopenmpt 0.7.15-r0 BSD-3-Clause https://lib.openmpt.org/libopenmpt/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/96736ce2812f953dd609b3e752275c9c3bb5900d/community/libopenmpt
+libpanelw 6.5_p20250503-r0 X11 https://invisible-island.net/ncurses/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/3fefbe8dda8b3e85458edb190e2f3a69ad16035c/main/ncurses
+libpciaccess 0.18.1-r0 X11 https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/9bda3b34ae265f5b18e3e0de94261e63dbe8d586/main/libpciaccess
+libplacebo 6.338.2-r3 LGPL-2.1-or-later https://code.videolan.org/videolan/libplacebo https://gitlab.alpinelinux.org/alpine/aports/-/tree/483f618fd3e0e18a393cccce8d72cc82cc420630/community/libplacebo
+libpng 1.6.59-r0 Libpng http://www.libpng.org https://gitlab.alpinelinux.org/alpine/aports/-/tree/e95748873fa2f7e0e54cf27557fe0deff27b6c80/main/libpng
+libprotobuf 29.4-r0 BSD-3-Clause https://github.com/protocolbuffers/protobuf https://gitlab.alpinelinux.org/alpine/aports/-/tree/5eaa1e1bfc982d5518c66df077252b5a72ffec60/main/protobuf
+libprotobuf-lite 29.4-r0 BSD-3-Clause https://github.com/protocolbuffers/protobuf https://gitlab.alpinelinux.org/alpine/aports/-/tree/5eaa1e1bfc982d5518c66df077252b5a72ffec60/main/protobuf
+libprotoc 29.4-r0 BSD-3-Clause https://github.com/protocolbuffers/protobuf https://gitlab.alpinelinux.org/alpine/aports/-/tree/5eaa1e1bfc982d5518c66df077252b5a72ffec60/main/protobuf
+libpulse 17.0-r5 LGPL-2.1-or-later https://www.freedesktop.org/wiki/Software/PulseAudio/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/2a6b4856c0c0acd9145849df274964af70bdcf46/community/pulseaudio
+librist 0.2.10-r1 BSD-2-Clause https://www.rist.tv/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/7fae7a223bdcca4f6796176c4db09417927060a5/community/librist
+librsvg 2.60.0-r0 LGPL-2.1-or-later https://wiki.gnome.org/Projects/LibRsvg https://gitlab.alpinelinux.org/alpine/aports/-/tree/329f3407b54d778a7ebe251a51f96dfe6bdd721f/community/librsvg
+libsharpyuv 1.5.0-r0 BSD-3-Clause https://developers.google.com/speed/webp https://gitlab.alpinelinux.org/alpine/aports/-/tree/5494fdecea7831c01f277cf8ca80719d02f47771/main/libwebp
+libsm 1.2.5-r0 MIT https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/b1ad94dc4022b4397665817e1dabc08afe2773e2/main/libsm
+libsndfile 1.2.2-r2 LGPL-2.1-or-later https://libsndfile.github.io/libsndfile/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/d93859baa482b061e8c2c9ce96f9253972147bed/main/libsndfile
+libsodium 1.0.20-r1 ISC https://github.com/jedisct1/libsodium https://gitlab.alpinelinux.org/alpine/aports/-/tree/00debc6526003a652f253fcd2ea2cddb664029ca/main/libsodium
+libsrt 1.5.3-r1 MPL-2.0 https://www.srtalliance.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/44ce39a091100c59a3bd90df6c0312d302be3171/community/libsrt
+libssh 0.11.2-r0 LGPL-2.1-or-later BSD-2-Clause https://www.libssh.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/32072e17f696bb081a5b7b66a148554ba272c1b7/community/libssh
+libssl3 3.5.10-r0 Apache-2.0 https://www.openssl.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/f8fa79965fd31253ef78cd8b81743935fb50ff5a/main/openssl
+libstdc++ 14.2.0-r6 GPL-2.0-or-later AND LGPL-2.1-or-later https://gcc.gnu.org https://gitlab.alpinelinux.org/alpine/aports/-/tree/fbf60319be3bbaf6dd32ef55cc6fb7189e05c266/main/gcc
+libSvtAv1Enc 2.3.0-r0 BSD-3-Clause-Clear https://gitlab.com/AOMediaCodec/SVT-AV1 https://gitlab.alpinelinux.org/alpine/aports/-/tree/945e81a3aca94a50333623aac83e467f9723e17c/community/svt-av1
+libtasn1 4.21.0-r0 LGPL-2.1-or-later https://www.gnu.org/software/gnutls/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/720f0a85f776c2020d1c4f420b849673cfc1213f/main/libtasn1
+libtheora 1.1.1-r18 BSD-3-Clause https://www.xiph.org https://gitlab.alpinelinux.org/alpine/aports/-/tree/33283848034c9885d984c8e8697c645c57324938/main/libtheora
+libunibreak 6.1-r0 Zlib https://github.com/adah1972/libunibreak https://gitlab.alpinelinux.org/alpine/aports/-/tree/3add37f3a9a86b35717f2cf7187158d28b328c2b/community/libunibreak
+libunistring 1.3-r0 GPL-2.0-or-later OR LGPL-3.0-or-later https://www.gnu.org/software/libunistring/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/22200a467cea998010743cc288889dbde0496d4a/main/libunistring
+libusb 1.0.28-r0 LGPL-2.1-or-later https://libusb.info/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/0ad4e679129e2210dd3376908eca629bdb046266/main/libusb
+libuuid 2.41.6-r1 BSD-3-Clause https://git.kernel.org/cgit/utils/util-linux/util-linux.git https://gitlab.alpinelinux.org/alpine/aports/-/tree/b91fb14e28957c6f5a13c02eb9ec136c82ebd50e/main/util-linux
+libva 2.22.0-r1 MIT https://01.org/linuxmedia https://gitlab.alpinelinux.org/alpine/aports/-/tree/398a5aee3025ec8a4d0d761e448dc86ac777fa09/main/libva
+libvdpau 1.5-r4 MIT https://gitlab.freedesktop.org/vdpau/libvdpau https://gitlab.alpinelinux.org/alpine/aports/-/tree/398a5aee3025ec8a4d0d761e448dc86ac777fa09/main/libvdpau
+libvorbis 1.3.7-r2 BSD-3-Clause https://xiph.org/vorbis https://gitlab.alpinelinux.org/alpine/aports/-/tree/fc95c59998285564fbcb0bfb2443898c62e10171/main/libvorbis
+libvpx 1.15.0-r0 BSD-3-Clause https://www.webmproject.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/572ebfeb56786d1d701690efe8a0cd8411962d16/community/libvpx
+libwebp 1.5.0-r0 BSD-3-Clause https://developers.google.com/speed/webp https://gitlab.alpinelinux.org/alpine/aports/-/tree/5494fdecea7831c01f277cf8ca80719d02f47771/main/libwebp
+libwebpdemux 1.5.0-r0 BSD-3-Clause https://developers.google.com/speed/webp https://gitlab.alpinelinux.org/alpine/aports/-/tree/5494fdecea7831c01f277cf8ca80719d02f47771/main/libwebp
+libwebpmux 1.5.0-r0 BSD-3-Clause https://developers.google.com/speed/webp https://gitlab.alpinelinux.org/alpine/aports/-/tree/5494fdecea7831c01f277cf8ca80719d02f47771/main/libwebp
+libx11 1.8.11-r0 X11 https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/857ef3b9553dcb3927c61119359520902fd2f710/main/libx11
+libxau 1.0.12-r0 MIT https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/c911b00ecb8f42c3281d4be61ce9acb4fe985a14/main/libxau
+libxaw 1.0.16-r1 MIT https://www.x.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/614e9166706cec427fc3d907b8d981390a42e088/main/libxaw
+libxcb 1.17.0-r0 MIT https://xcb.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/56abd9107430e190174cbc368cf4d9faa6bdd758/main/libxcb
+libxcomposite 0.4.6-r5 MIT https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/614e9166706cec427fc3d907b8d981390a42e088/main/libxcomposite
+libxcursor 1.2.3-r0 MIT https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/1d6d12ed6f5cc1fc2e382d0bdc6fc90712745e8a/main/libxcursor
+libxcvt 0.1.3-r0 custom https://gitlab.freedesktop.org/xorg/lib/libxcvt https://gitlab.alpinelinux.org/alpine/aports/-/tree/68e887cbf59009caf08c641174e4d706c87074d7/community/libxcvt
+libxdamage 1.1.6-r5 MIT https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/614e9166706cec427fc3d907b8d981390a42e088/main/libxdamage
+libxdmcp 1.1.5-r1 MIT https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/614e9166706cec427fc3d907b8d981390a42e088/main/libxdmcp
+libxext 1.3.6-r2 MIT https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/614e9166706cec427fc3d907b8d981390a42e088/main/libxext
+libxfixes 6.0.1-r4 MIT https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/614e9166706cec427fc3d907b8d981390a42e088/main/libxfixes
+libxfont2 2.0.7-r0 MIT https://www.x.org https://gitlab.alpinelinux.org/alpine/aports/-/tree/82328476b26cd74c105f4759a9cd9c271b5bb75f/community/libxfont2
+libxft 2.3.8-r3 MIT https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/614e9166706cec427fc3d907b8d981390a42e088/main/libxft
+libxinerama 1.1.5-r4 MIT https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/614e9166706cec427fc3d907b8d981390a42e088/main/libxinerama
+libxkbfile 1.1.3-r0 MIT https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/b1d387b24ddf55940c59aff7cc326d1df88f7ed6/main/libxkbfile
+libxml2 2.13.9-r2 MIT https://gitlab.gnome.org/GNOME/libxml2 https://gitlab.alpinelinux.org/alpine/aports/-/tree/f08157816b73e90320b4958932dccf76c6412bd1/main/libxml2
+libxmu 1.2.1-r0 MIT https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/02a824efdb1a6591d6be6f91c41a3431e7748b38/main/libxmu
+libxpm 3.5.19-r0 X11 https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/6a9b9cd9d79074041cbb7f4efb7e396169173dc1/main/libxpm
+libxrandr 1.5.4-r1 MIT https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/614e9166706cec427fc3d907b8d981390a42e088/main/libxrandr
+libxrender 0.9.12-r0 MIT https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/74030d4140b68e8d4d36a357751f156ab31840c2/main/libxrender
+libxshmfence 1.3.3-r0 MIT https://www.x.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/8bac74716d06c84627ab02d101fd9d2bafd0a34c/main/libxshmfence
+libxt 1.3.1-r0 MIT https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/60222ebeadec75e483e49194130c6963d0fcbf75/main/libxt
+libxtst 1.2.5-r0 MIT https://wiki.freedesktop.org/xorg/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/f285d63f704f8e1c74e14ca7abceb419383922c9/main/libxtst
+libxxf86vm 1.1.7-r0 MIT https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/1d33cdc5eccb275f8411d55b72958858dc4f53fd/main/libxxf86vm
+libzmq 4.3.5-r2 MPL-2.0 https://zeromq.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/8bac74716d06c84627ab02d101fd9d2bafd0a34c/main/zeromq
+lilv-libs 0.24.26-r0 ISC https://drobilla.net/software/lilv https://gitlab.alpinelinux.org/alpine/aports/-/tree/7a9fe8d68c81cd19dd49d1bf2f9f67cdd17105f9/community/lilv
+linux-pam 1.7.1-r0 BSD-3-Clause https://www.kernel.org/pub/linux/libs/pam https://gitlab.alpinelinux.org/alpine/aports/-/tree/2999dc18dd4a2dd0fd19355b4131a3440d7951e3/main/linux-pam
+llvm20-libs 20.1.8-r0 Apache-2.0 https://llvm.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/9cf763a63d7ef49e00a4c6becac86468771fe592/main/llvm20
+lz4-libs 1.10.0-r0 BSD-2-Clause AND GPL-2.0-or-later https://github.com/lz4/lz4 https://gitlab.alpinelinux.org/alpine/aports/-/tree/a886e2e46171e6d5991dc91c492ae748a83b40e4/main/lz4
+mbedtls 3.6.8-r0 Apache-2.0 OR GPL-2.0-or-later https://www.trustedfirmware.org/projects/mbed-tls/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/911125ed67c244f96e675b936e3d06883f0c0c41/main/mbedtls
+mcookie 2.41.6-r1 Public-Domain https://git.kernel.org/cgit/utils/util-linux/util-linux.git https://gitlab.alpinelinux.org/alpine/aports/-/tree/b91fb14e28957c6f5a13c02eb9ec136c82ebd50e/main/util-linux
+mesa 25.1.9-r0 MIT AND SGI-B-2.0 AND BSL-1.0 https://www.mesa3d.org https://gitlab.alpinelinux.org/alpine/aports/-/tree/dd9d35b82a5100ea5a3440943a74ab3bf71db4e5/main/mesa
+mesa-gl 25.1.9-r0 MIT AND SGI-B-2.0 AND BSL-1.0 https://www.mesa3d.org https://gitlab.alpinelinux.org/alpine/aports/-/tree/dd9d35b82a5100ea5a3440943a74ab3bf71db4e5/main/mesa
+mkfontscale 1.2.3-r1 MIT https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/d3b558e1b8572decb53ac74fe4f3a5393fdb2eb9/main/mkfontscale
+mpdecimal 4.0.1-r0 BSD-2-Clause https://www.bytereef.org/mpdecimal/index.html https://gitlab.alpinelinux.org/alpine/aports/-/tree/c0519b85456e9b838e3142e1d233aab0b433b476/main/mpdecimal
+mpg123-libs 1.32.10-r0 LGPL-2.1-only https://www.mpg123.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/b26999d341a7d5c9a76cf5a2fba35bcefd27d971/main/mpg123
+musl 1.2.5-r13 MIT https://musl.libc.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/ddaf59b84bc6983a37d6e24d2210c2c4791642bb/main/musl
+ncurses-terminfo-base 6.5_p20250503-r0 X11 https://invisible-island.net/ncurses/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/3fefbe8dda8b3e85458edb190e2f3a69ad16035c/main/ncurses
+nettle 3.10.2-r0 GPL-2.0-or-later OR LGPL-3.0-or-later https://www.lysator.liu.se/~nisse/nettle/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/d1a58b83bd3186946ce6c0d5e1ee2bf9a8592bec/main/nettle
+numactl 2.0.18-r0 LGPL-2.1-only https://github.com/numactl/numactl https://gitlab.alpinelinux.org/alpine/aports/-/tree/1800f4f0060aa17fbe10686a0a66161b216c5bf9/main/numactl
+openexr-libiex 3.3.11-r0 BSD-3-Clause https://www.openexr.com/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/ec67f14a2f1b9242998561877e34b68a5c1f6cbe/community/openexr
+openexr-libilmthread 3.3.11-r0 BSD-3-Clause https://www.openexr.com/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/ec67f14a2f1b9242998561877e34b68a5c1f6cbe/community/openexr
+openexr-libopenexr 3.3.11-r0 BSD-3-Clause https://www.openexr.com/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/ec67f14a2f1b9242998561877e34b68a5c1f6cbe/community/openexr
+openexr-libopenexrcore 3.3.11-r0 BSD-3-Clause https://www.openexr.com/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/ec67f14a2f1b9242998561877e34b68a5c1f6cbe/community/openexr
+opus 1.5.2-r1 BSD-3-Clause https://www.opus-codec.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/398a5aee3025ec8a4d0d761e448dc86ac777fa09/main/opus
+orc 0.4.40-r1 BSD-2-Clause https://gstreamer.freedesktop.org/modules/orc.html https://gitlab.alpinelinux.org/alpine/aports/-/tree/8bac74716d06c84627ab02d101fd9d2bafd0a34c/main/orc
+p11-kit 0.26.2-r0 BSD-3-Clause https://p11-glue.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/63236622fcbb6476e5727bb6213fcd48fe7ff6fc/main/p11-kit
+pango 1.56.3-r0 LGPL-2.1-or-later https://www.pango.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/7072d5b4762ad6280669406526c5f391e444800e/main/pango
+pcre2 10.46-r1 BSD-3-Clause https://pcre.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/f5ca111ded52f3c1f4298b09e118af54fba80aa1/main/pcre2
+perl 5.40.4-r0 Artistic-1.0-Perl OR GPL-1.0-or-later https://www.perl.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/3dc7e75dc15209dcdf940bea52ec094d29e0ad73/main/perl
+pixman 0.46.4-r0 MIT https://gitlab.freedesktop.org/pixman https://gitlab.alpinelinux.org/alpine/aports/-/tree/43db2f639237fba90ef09320e83f847561d9b0fc/main/pixman
+pkgconf 2.4.3-r0 ISC https://gitea.treehouse.systems/ariadne/pkgconf https://gitlab.alpinelinux.org/alpine/aports/-/tree/5be535df8a0565ca60a69a44601937d4288e353c/main/pkgconf
+protobuf 29.4-r0 BSD-3-Clause https://github.com/protocolbuffers/protobuf https://gitlab.alpinelinux.org/alpine/aports/-/tree/5eaa1e1bfc982d5518c66df077252b5a72ffec60/main/protobuf
+protoc 29.4-r0 BSD-3-Clause https://github.com/protocolbuffers/protobuf https://gitlab.alpinelinux.org/alpine/aports/-/tree/5eaa1e1bfc982d5518c66df077252b5a72ffec60/main/protobuf
+pyc 3.12.16-r0 PSF-2.0 https://www.python.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/712199df117586aee4a5a8138360636deafcae27/main/python3
+python3 3.12.16-r0 PSF-2.0 https://www.python.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/712199df117586aee4a5a8138360636deafcae27/main/python3
+python3-pyc 3.12.16-r0 PSF-2.0 https://www.python.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/712199df117586aee4a5a8138360636deafcae27/main/python3
+python3-pycache-pyc0 3.12.16-r0 PSF-2.0 https://www.python.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/712199df117586aee4a5a8138360636deafcae27/main/python3
+rav1e-libs 0.7.1-r2 BSD-2-Clause custom https://github.com/xiph/rav1e https://gitlab.alpinelinux.org/alpine/aports/-/tree/af6290b84a338adf00a616bf6745a0a974bb8e85/community/rav1e
+readline 8.2.13-r1 GPL-3.0-or-later https://tiswww.cwru.edu/php/chet/readline/rltop.html https://gitlab.alpinelinux.org/alpine/aports/-/tree/be0833caee3020f089f02c5d7223e971a9a11ffb/main/readline
+scrcpy 3.2-r0 Apache-2.0 https://github.com/Genymobile/scrcpy https://gitlab.alpinelinux.org/alpine/aports/-/tree/5374cbb55eeada41511b254e5ec1ff1495e8a88c/community/scrcpy
+sdl2-compat 2.32.56-r0 Zlib https://github.com/libsdl-org/sdl2-compat https://gitlab.alpinelinux.org/alpine/aports/-/tree/dd73e9f9a5cbf2b515e493bb6aea177c419459d5/community/sdl2-compat
+sdl3 3.2.16-r0 Zlib https://www.libsdl.org https://gitlab.alpinelinux.org/alpine/aports/-/tree/9937179a4a4f9a07737ae8d4724fc914af717797/community/sdl3
+serd-libs 0.32.4-r0 ISC https://drobilla.net/software/serd https://gitlab.alpinelinux.org/alpine/aports/-/tree/f7ee2ce8b501673aab324f6ea8e846956b2df6f6/community/serd
+shaderc 2024.4-r0 Apache-2.0 https://github.com/google/shaderc https://gitlab.alpinelinux.org/alpine/aports/-/tree/c57ee0d8ef00b94b81fa816b1cbe0a135161846a/community/shaderc
+shared-mime-info 2.4-r6 GPL-2.0-or-later https://www.freedesktop.org/Software/shared-mime-info https://gitlab.alpinelinux.org/alpine/aports/-/tree/928e1a4d6ab69057a9b8db5dd8b3077e06a0c0ec/main/shared-mime-info
+skalibs-libs 2.14.4.0-r0 ISC https://skarnet.org/software/skalibs/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/b9c5072464571b09666b65869410ee3d40d2ebb2/main/skalibs
+sord-libs 0.16.18-r0 ISC https://drobilla.net/software/sord https://gitlab.alpinelinux.org/alpine/aports/-/tree/3e0200da7a37f7a5cc00a9bb48ff6ba8213dda6f/community/sord
+soxr 0.1.3-r7 LGPL-2.1-or-later https://sourceforge.net/projects/soxr/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/46765a0eade20ce05a3b3483d7df3dab282af6fd/community/soxr
+speexdsp 1.2.1-r2 BSD-3-Clause https://www.speex.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/33283848034c9885d984c8e8697c645c57324938/main/speexdsp
+spirv-tools 1.4.313.0-r0 Apache-2.0 https://github.com/KhronosGroup/SPIRV-Tools https://gitlab.alpinelinux.org/alpine/aports/-/tree/5e92a103a8ac7baea97f089965f902c4b738c191/main/spirv-tools
+sqlite-libs 3.49.2-r1 blessing https://www.sqlite.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/dac9cea7503a4e9b84d647aab2492d733ac4ac8c/main/sqlite
+sratom 0.6.18-r0 ISC https://drobilla.net/software/sratom https://gitlab.alpinelinux.org/alpine/aports/-/tree/8693ee0ed4bed2530f7f31355b9bb80ef8aedefa/community/sratom
+ssl_client 1.37.0-r21 GPL-2.0-only https://busybox.net/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/25f5fb6a37f4d6e90ed7605f669d419effd6eff2/main/busybox
+tdb-libs 1.4.12-r0 LGPL-3.0-or-later https://tdb.samba.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/b425c2fd36875d7491c901ee3ec8529a794c0d41/main/tdb
+tiff 4.7.2-r0 libtiff https://gitlab.com/libtiff/libtiff https://gitlab.alpinelinux.org/alpine/aports/-/tree/a19ba329cabf74e010b845cae4368898ba6dbc03/main/tiff
+tigervnc 1.15.0-r0 GPL-2.0-or-later https://tigervnc.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/21a12963455b9340128ced2f4b16544b27032d8b/community/tigervnc
+util-macros 1.20.1-r0 MIT https://xorg.freedesktop.org https://gitlab.alpinelinux.org/alpine/aports/-/tree/703e2dac1c698c3d15461b47b9a3952fe5a92107/main/util-macros
+utmps-libs 0.1.3.1-r0 ISC https://skarnet.org/software/utmps/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/b8ca1510561d9fa9594fd4e3b5223d7749e6da0a/main/utmps
+v4l-utils-libs 1.28.1-r1 LGPL-2.0-or-later https://linuxtv.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/49f40e0ee2886446743113cce20a905b3c1cbab1/community/v4l-utils
+vidstab 1.1.1-r0 GPL-2.0-or-later http://public.hronopik.de/vid.stab/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/44ce39a091100c59a3bd90df6c0312d302be3171/community/vidstab
+vulkan-loader 1.4.313.0-r0 Apache-2.0 https://www.khronos.org/vulkan https://gitlab.alpinelinux.org/alpine/aports/-/tree/9831a424f85f73585d7095b01031fac353211eda/main/vulkan-loader
+wayland-libs-client 1.23.1-r3 MIT https://wayland.freedesktop.org https://gitlab.alpinelinux.org/alpine/aports/-/tree/4abf33c74f2d6576e60fa01507040e9137709fc1/main/wayland
+wayland-libs-server 1.23.1-r3 MIT https://wayland.freedesktop.org https://gitlab.alpinelinux.org/alpine/aports/-/tree/4abf33c74f2d6576e60fa01507040e9137709fc1/main/wayland
+x264-libs 0.164.3108-r0 GPL-2.0-or-later https://www.videolan.org/developers/x264.html https://gitlab.alpinelinux.org/alpine/aports/-/tree/c4a5997f85f5adc6ddc724b7bf65a8e0c102b60b/community/x264
+x265-libs 3.6-r0 GPL-2.0-or-later https://www.videolan.org/developers/x265.html https://gitlab.alpinelinux.org/alpine/aports/-/tree/6903954acc2e9cf013f0cf17e744b9be25daf84c/community/x265
+xauth 1.1.3-r0 custom https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/aa3bb663ec5043c18fa20c04a451b94c8bd3b9c9/community/xauth
+xcb-util 0.4.1-r3 MIT https://xcb.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/33283848034c9885d984c8e8697c645c57324938/main/xcb-util
+xfe 2.0.1-r0 GPL-2.0-only http://roland65.free.fr/xfe/index.php?page=home https://gitlab.alpinelinux.org/alpine/aports/-/tree/b7f2b6b2004e32233eb470dba0415d2a6242d27e/community/xfe
+xinit 1.4.3-r0 MIT https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/5c709d4484073ee7a65a44d44e2d0704b61f12c0/community/xinit
+xkbcomp 1.5.0-r0 MIT https://xorg.freedesktop.org https://gitlab.alpinelinux.org/alpine/aports/-/tree/7cce7621b7ca94b8be482625a456e7d31dc5d1cb/main/xkbcomp
+xkeyboard-config 2.43-r0 MIT https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config https://gitlab.alpinelinux.org/alpine/aports/-/tree/4f37a562ee62763122c3f5d5060f2ee6ba0d01ea/main/xkeyboard-config
+xmodmap 1.0.11-r1 MIT https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/1c8874eacceeaf02712129a30a1bbdab7be04528/community/xmodmap
+xrdb 1.2.2-r0 MIT https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/6867e384dbfbd0b8efadbca989e9778190e89496/community/xrdb
+xsetroot 1.1.3-r1 MIT https://xorg.freedesktop.org/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/1c8874eacceeaf02712129a30a1bbdab7be04528/community/xsetroot
+xterm 399-r0 MIT https://invisible-island.net/xterm https://gitlab.alpinelinux.org/alpine/aports/-/tree/4a5d6084404d7aa7ab35f2234ef5ecee1d7022c7/community/xterm
+xvidcore 1.3.7-r2 GPL-2.0-or-later https://www.xvid.com/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/33283848034c9885d984c8e8697c645c57324938/community/xvidcore
+xz-libs 5.8.5-r0 GPL-2.0-or-later AND 0BSD AND Public-Domain AND LGPL-2.1-or-later https://tukaani.org/xz/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/289357ec7195af033bf305dd199f2a414d8d264a/main/xz
+zimg 3.0.5-r3 WTFPL https://github.com/sekrit-twc/zimg https://gitlab.alpinelinux.org/alpine/aports/-/tree/6f7e910bbb2d8c50b3f27ce9a353f110ca69098f/community/zimg
+zix-libs 0.6.2-r0 ISC http://drobilla.net/category/zix https://gitlab.alpinelinux.org/alpine/aports/-/tree/52e48ad0f5f636c5135edf6005de3423f42661a5/community/zix
+zlib 1.4-r0 Zlib https://zlib.net/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/a01d2885b6dc5443913a4a40f3689984ab66e7bb/main/zlib
+zstd-libs 1.6.0-r1 BSD-3-Clause OR GPL-2.0-or-later https://facebook.github.io/zstd/ https://gitlab.alpinelinux.org/alpine/aports/-/tree/6976715f48fa7f64eff750fa550f4047844b521a/main/zstd
+fastfetch 2.44.0-r0 MIT https://github.com/fastfetch-cli/fastfetch/tree/2.44.0

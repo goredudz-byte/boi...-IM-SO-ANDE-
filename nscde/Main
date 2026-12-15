@@ -1,0 +1,106 @@
+#
+# This file is a part of the NsCDE - Not so Common Desktop Environment
+# Author: Hegel3DReloaded
+# Licence: GPLv3
+#
+
+################################
+# NsCDE FVWM Main config root
+################################
+
+Test (Restart) Echo NsCDE: Restarting
+Test (Init) Echo NsCDE: Starting initialization
+
+# Core variables for diverting paths and setting early parameters
+SetEnv NSCDE_VERSION 2.3
+SetEnv NSCDE_FVWM_VERSION_NUM $[version.num]
+SetEnv NSCDE_FVWM_VERSION_INFO $[version.info]
+SetEnv FVWM_DATADIR $[NSCDE_DATADIR]/fvwm
+SetEnv FVWM_USERDIR $[HOME]/.NsCDE
+SetEnv FVWM_SCRIPTDIR $[NSCDE_LIBDIR]/scripts
+SetEnv FVWM_FORMDIR $[NSCDE_LIBDIR]/forms
+Test (EnvMatch FVWM_IS_FVWM3 1) SetEnv FVWM3_LOGFILE $[FVWM_USERDIR]/tmp/fvwm.log
+
+# Cleanup all what may be hardcoded builtin
+DestroyStyle *
+
+# Core Options, if necessary, can be overriden later
+ExecUseShell /bin/sh
+Emulate Mwm
+IgnoreModifiers L25
+ImagePath $[FVWM_USERDIR]/icons:$[NSCDE_DATADIR]/icons:$[NSCDE_ROOT]/share/icons:$[HOME]/.icons:$[HOME]/.local/share/icons:/usr/share/icons:/usr/local/share/icons:$[NSCDE_DATADIR]/fallback/icons
+LocalePath $[NSCDE_ROOT]/share/locale;NsCDE:$[NSCDE_ROOT]/share/locale;NsCDE-Subpanels:+
+InfoStoreAdd menudclicktm 750
+ClickTime $[infostore.menudclicktm]
+
+# Same for the WindowList: default font size for WindowList
+# and WindoList Title: can be "small", "normal" and "large"
+# Must be defined before calling f_ReadMainConfig
+InfoStoreAdd windowlist.fontsize large
+InfoStoreAdd windowlist.title.fontsize large
+
+# Default number of Front Panel launchers. Overrided later from NsCDE.conf
+InfoStoreAdd FP.LeftLaunchersNum 5
+InfoStoreAdd FP.RightLaunchersNum 5
+
+# Fallback defaults - normal mode
+InfoStoreAdd kbd_bind_set cua
+InfoStoreAdd sandboxmode 0
+InfoStoreAdd desknum 4
+InfoStoreAdd ewmh.base.struts "0 0 0 86"
+InfoStoreAdd frontpanel.on.top 0
+InfoStoreAdd frontpanel.pos.placement "screen c 50-50w -0p ewmhiwa"
+InfoStoreAdd stalonetray.pos.placement "-0 -0 ewmhiwa"
+InfoStoreAdd gkrellm.pos.placement "-0 +0 ewmhiwa"
+# ANDE compact NsCDE adaptation, 2026. FVWM 2.7, no external theme generators.
+ModulePath /usr/libexec/fvwm/2.7.0:+
+Read /opt/nscde/Colorset.fvwmconf
+Read /opt/nscde/Font-96dpi.fvwmconf
+Read /opt/nscde/Style.fvwmconf
+DefaultFont "$[infostore.font.variable.normal.medium]"
+DesktopSize 1x1
+EdgeScroll 0 0
+EwmhBaseStruts 0 0 0 88
+Style * ClickToFocus, FPGrabFocus, SmartPlacement
+Style AndeKeys NeverFocus, !FPGrabFocus, StaysOnTop, Sticky, UsePPosition
+Style FrontPanel !FPGrabFocus, NeverFocus, Sticky, StaysOnTop
+Mouse 1 R A Menu ANDE
+Mouse 3 R A Menu ANDE
+Mouse 1 T A Move
+Mouse 1 FS A Resize
+Mouse 1 1 A Menu ANDEWindow
+Mouse 1 2 A Maximize
+Mouse 1 4 A Iconify
+Mouse 3 T A Menu ANDEWindow
+Mouse 1 I A Iconify off
+Key Tab A M WindowList
+Key F4 A M Close
+AddToMenu ANDEWindow "Window" Title
++ "Move" Move
++ "Resize" Resize
++ "Maximize" Maximize
++ "Minimize" Iconify
++ "Close" Close
+AddToMenu Setup "X11 setup" Title
++ "Use Shizuku" Exec exec /bin/sh /request -4
++ "Switch to ADB" Exec exec /bin/sh /request -5
++ "Waydroid" Exec exec xterm -e /bin/sh /xapp waydroid
++ "Pair phone" Exec exec xterm -e /bin/sh /xapp pair
++ "Reconnect" Exec exec xterm -e /bin/sh /xapp connect
++ "Stop local bridge" Exec exec xterm -e /bin/sh /xapp stop
+AddToMenu ANDE "ANDE  /  NsCDE" Title
++ "Android apps (fast)" Popup NativeApps
++ "Android apps (system)" Popup SystemApps
++ "Android apps (X11)" Popup XApps
++ "X11 setup" Popup Setup
++ "Android downloads" Exec exec /bin/sh /request -2
++ "Files" Exec exec xfe /root
++ "Keyboard" Exec exec /ande-keys
++ "Terminal" Exec exec xterm -fa Monospace -fs 13
++ "Termux shell" Exec exec xterm -e /usr/local/bin/ande shell
++ "Windows" WindowList
++ "Session and desktop mode" Exec exec /bin/sh /request -3
+Read /root/.icewm/nscde-menu
+Read /opt/nscde/FrontPanel
+AddToFunc StartFunction
++ I Module FvwmButtons FrontPanel

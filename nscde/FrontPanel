@@ -1,0 +1,81 @@
+#
+# This file is a part of the NsCDE - Not so Common Desktop Environment
+# Author: Hegel3DReloaded
+# Licence: GPLv3
+#
+
+#############################################
+#                                           #
+# FvwmButtons as CDE Front Panel for NsCDE  # 
+#                                           #
+#############################################
+
+#
+# Clean all on start
+#
+DestroyModuleConfig FrontPanel: *
+# ANDE compact port, 2026. Fixed panel dimensions and Android actions.
+InfoStoreAdd FP.Columns 810
+InfoStoreAdd FP.RightHandlerX 789
+*FrontPanel: Geometry 810x79+231-0
+*FrontPanel: Colorset 1
+*FrontPanel: Font $[infostore.font.variable.normal.small]
+*FrontPanel: Rows 79
+*FrontPanel: Columns $[infostore.FP.Columns]
+*FrontPanel: BoxSize fixed
+
+#
+# Leftmost container: Menu button and left FP handle, plus some pixels for real look fix.
+#
+*FrontPanel: (21x79+0+0, Container(Rows 80, Columns 20, Frame 1))
+
+*FrontPanel: (1x79+0+0, Colorset 14, Id MenuBtnGapV, Frame 0, Padding 0 0)
+
+*FrontPanel: (19x1+1+0, Colorset 14, Id MenuBtnGapH1, Frame 0, Padding 0 0)
+
+*FrontPanel: (19x14+1+1, Id PanelMenu, Frame 1, Icon NsCDE/FpMenu.xpm, Padding 0 0, \
+ Action (Mouse 1) Menu ANDE, \
+ Action (Mouse 2) Menu ANDE, \
+ Action (Mouse 3) Menu ANDE)
+
+*FrontPanel: (19x1+1+15, Colorset 14, Id MenuBtnGapH2, Frame 0, Padding 0 0)
+
+*FrontPanel: (19x63+1+16, Id PanelHandleLeft, Frame 0, Icon NsCDE/FpHandle.xpm, Padding 0 0, \
+ ActionOnPress, \
+ Action (Mouse 1) Next (FrontPanel, CirculateHit) Move, \
+ Action (Mouse 2) Menu ANDE, \
+ Action (Mouse 3) Menu ANDE)
+
+*FrontPanel: (End)
+*FrontPanel: (72x79+21+0, Frame 2, Icon NsCDE/Fpapps.l.pm, Title "Apps", Action (Mouse 1) Menu ANDE)
+*FrontPanel: (72x79+93+0, Frame 2, Icon NsCDE/Fphome.l.pm, Title "Files", Action (Mouse 1) Exec exec xfe /root)
+*FrontPanel: (72x79+165+0, Frame 2, Icon NsCDE/Fpterm.l.pm, Title "Terminal", Action (Mouse 1) Exec exec xterm -fa Monospace -fs 13)
+*FrontPanel: (72x79+237+0, Frame 2, Icon NsCDE/DtKeybd.l.pm, Title "Keyboard", Action (Mouse 1) Exec exec /ande-keys)
+*FrontPanel: (72x79+501+0, Frame 2, Icon NsCDE/Fpmenu.l.pm, Title "Windows", Action (Mouse 1) WindowList)
+*FrontPanel: (72x79+573+0, Frame 2, Icon NsCDE/Dtterm.l.pm, Title "Fastfetch", Action (Mouse 1) Exec exec xterm -hold -e /usr/local/bin/fastfetch)
+*FrontPanel: (72x79+645+0, Frame 2, Icon NsCDE/Fpstyle.l.pm, Title "Setup", Action (Mouse 1) Menu Setup)
+*FrontPanel: (72x79+717+0, Frame 2, Icon NsCDE/Dtkey.l.pm, Title "Session", Action (Mouse 1) Exec exec /bin/sh /request -3)
+*FrontPanel: (96x39+309+0, Colorset 20, Frame 2, Title "Desk 1", Action (Mouse 1) GotoDesk 0 0)
+*FrontPanel: (96x39+405+0, Colorset 21, Frame 2, Title "Desk 2", Action (Mouse 1) GotoDesk 0 1)
+*FrontPanel: (96x39+309+39, Colorset 22, Frame 2, Title "Desk 3", Action (Mouse 1) GotoDesk 0 2)
+*FrontPanel: (96x39+405+39, Colorset 23, Frame 2, Title "Desk 4", Action (Mouse 1) GotoDesk 0 3)
+*FrontPanel: (21x79+$[infostore.FP.RightHandlerX]+0, Container(Rows 79, Columns 21, Frame 1))
+
+*FrontPanel: (21x1+0+0, Colorset 14, Id IconifyBtnGapH1, Frame 0, Padding 0 0)
+
+*FrontPanel: (20x14+0+1, Id PanelIconify, Frame 1, Icon NsCDE/FpIconify.xpm, Padding 0 0, \
+ Action (Mouse 1) Next (FrontPanel, CirculateHit) Iconify, \
+ Action (Mouse 2) Nop, \
+ Action (Mouse 3) Next (FrontPanel, CirculateHit) Raise)
+
+*FrontPanel: (20x1+0+15, Colorset 14, Id IconifyBtnGapH2, Frame 0, Padding 0 0)
+
+*FrontPanel: (20x63+0+16, Id PanelHandleRight, Frame 0, Icon NsCDE/FpHandle.xpm, Padding 0 0, \
+ ActionOnPress, \
+ Action (Mouse 1) Next (FrontPanel, CirculateHit) Move, \
+ Action (Mouse 2) Menu ANDE, \
+ Action (Mouse 3) Menu ANDE)
+
+*FrontPanel: (1x78+20+1, Colorset 15, Id IconifyBtnGapV, Frame 0, Padding 0 0)
+
+*FrontPanel: (End)

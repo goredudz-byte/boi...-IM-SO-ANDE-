@@ -1,0 +1,4 @@
+#!/data/data/com.termux/files/usr/bin/sh
+# Optional Termux:Boot hook. Android may block a background activity launch.
+sleep 10
+am start --user current -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -n org.ande.desktop/android.app.NativeActivity
